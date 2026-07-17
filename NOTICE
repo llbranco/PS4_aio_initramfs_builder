@@ -5,7 +5,15 @@ Copyright (c) 2026 Luciano Branco
 Third-Party Notices
 -------------------------------------------------------------------------------
 
-This project contains code derived from the Better Initramfs project.
+PS4_aio_initramfs_builder is an independent open source project created by Luciano Branco.
+
+Some source files are derived from the original Better Initramfs project by
+Piotr Karbowski and retain their original copyright notices and BSD
+3-Clause license.
+
+The PS4-specific functionality, installer, recovery environment,
+architecture and all new components were independently developed for
+this project.
 
 Original Project:
 https://bitbucket.org/piotrkarbowski/better-initramfs
@@ -17,14 +25,14 @@ Original Copyright:
 Copyright (c) 2010-2013 Piotr Karbowski
 All rights reserved.
 
-The original Better Initramfs source code is licensed under the BSD 3-Clause
-License.
+The original Better Initramfs source code is licensed under the BSD
+3-Clause License.
 
-Files derived from the original Better Initramfs retain their original license
-and copyright notices.
+Files derived from the original Better Initramfs retain their original
+copyright notices and BSD 3-Clause license.
 
-Substantial modifications, extensions and new functionality have been added for
-PlayStation 4 Linux support, including but not limited to:
+Substantial modifications, extensions and new functionality have been
+added for PlayStation 4 Linux support, including but not limited to:
 
 - Complete installer environment
 - Recovery Shell integration
@@ -38,8 +46,13 @@ PlayStation 4 Linux support, including but not limited to:
 - Builder enhancements
 - General bug fixes and optimizations
 
-Unless otherwise stated in the file header, all newly created source files are
-Copyright (c) 2026 Luciano Branco and are licensed under the MIT License.
+Unless otherwise stated in the file header, all newly created source
+files are Copyright (c) 2026 Luciano Branco and are licensed under the
+MIT License.
 
-This project is not affiliated with, endorsed by, or sponsored by Piotr
-Karbowski.
+This project is not affiliated with, endorsed by, sponsored by, or
+maintained by Piotr Karbowski.
+
+The inclusion of code derived from Better Initramfs does not imply any
+endorsement, contribution or participation by the original author in
+the development of this project.
