@@ -54,3 +54,9 @@ The goal is to make testing, installing, and managing multiple Linux distributio
 ---
 
 **Status:** WIP
+
+## License and Credits
+
+This project is distributed under the **MIT License**, as detailed in the `LICENSE` file.
+
+**Important Note:** The `init` file contained in this repository is a derivative work based on the [better-initramfs](https://bitbucket.org/piotrkarbowski/better-initramfs) project, which is licensed under the **BSD 3-Clause License**. The conditions regarding usage, redistribution, and the retention of the original copyright notice described in that file's header must be respected.
