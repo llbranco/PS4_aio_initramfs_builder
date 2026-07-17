@@ -1,0 +1,51 @@
+# AUTHORS
+
+===============================================================================
+Project Author
+===============================================================================
+
+Luciano Branco
+
+Creator and lead developer of the PS4 aio initramfs ( THIS PROJECT )
+
+Responsible for the project architecture, PlayStation 4 integration,
+installer design, recovery environment, new features, maintenance,
+documentation and future development.
+
+===============================================================================
+Acknowledgements
+===============================================================================
+
+This project was inspired by the original Better Initramfs project created by:
+
+Piotr Karbowski
+https://bitbucket.org/piotrkarbowski/better-initramfs
+
+Piotr Karbowski is the original author of Better Initramfs, which served as
+the foundation and inspiration for parts of this project.
+
+He did not participate in the design, implementation, maintenance or
+development of the PS4 Better Initramfs project.
+
+===============================================================================
+Major Development
+===============================================================================
+
+Luciano Branco (aka LLBRANCO)
+
+- Project creation
+- PlayStation 4 improvements
+- Recovery Shell redesign
+- Complete installer implementation
+- Both Internal and External installation support in the same initramfs
+- Internal multiboot
+- External multiboot
+- Image-based installation
+- Partition-based installation
+- Filesystem support improvements (support to ext2,ext4 and btrfs)
+- Builder redesign
+- Compatibility layer
+- Bug fixes
+- Performance optimizations
+- Documentation
+- Ongoing maintenance
