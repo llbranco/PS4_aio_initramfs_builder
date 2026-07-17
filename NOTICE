@@ -1,0 +1,45 @@
+PS4_aio_initramfs_builder
+Copyright (c) 2026 Luciano Branco
+
+-------------------------------------------------------------------------------
+Third-Party Notices
+-------------------------------------------------------------------------------
+
+This project contains code derived from the Better Initramfs project.
+
+Original Project:
+https://bitbucket.org/piotrkarbowski/better-initramfs
+
+Original Author:
+Piotr Karbowski <piotr.karbowski@gmail.com>
+
+Original Copyright:
+Copyright (c) 2010-2013 Piotr Karbowski
+All rights reserved.
+
+The original Better Initramfs source code is licensed under the BSD 3-Clause
+License.
+
+Files derived from the original Better Initramfs retain their original license
+and copyright notices.
+
+Substantial modifications, extensions and new functionality have been added for
+PlayStation 4 Linux support, including but not limited to:
+
+- Complete installer environment
+- Recovery Shell integration
+- Internal and external installation support
+- Image-based installation
+- Partition-based installation
+- Internal and external multiboot
+- Multiple Linux distribution support
+- PlayStation 4 specific boot improvements
+- Additional filesystem support
+- Builder enhancements
+- General bug fixes and optimizations
+
+Unless otherwise stated in the file header, all newly created source files are
+Copyright (c) 2026 Luciano Branco and are licensed under the MIT License.
+
+This project is not affiliated with, endorsed by, or sponsored by Piotr
+Karbowski.
